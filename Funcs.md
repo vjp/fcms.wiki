@@ -1,0 +1,50 @@
+== Функции ==
+
+ - add (<UPID>,<PRMVALUESHASHREF>) - создание нового нижнего объекта (<UPID> - id объекта к которому добавлеям, <PRMVALUESHASHREF> - ссылка на хеш параметр=>значение)
+
+ - backref(<UPPERID>,<PRM>,<CONDITION>,<ID>) - обратная ссылка, список объектов находящихся ниже UPPERID ссылающихся на объект ID в параметре PRM с выполняющимся условием CONDITION (если <UPPERID>=0 или не задан, возвращаются все объекты ссылающиеся параметром PRM на текущий
+
+ - cgi (<PRMNAME>) - возвращает значение cgi параметра
+ - clear
+ - clearcache() - очищает сохраненный кеш
+ - count
+ - csv (<OBJID>) - возвращает cvs файл собранный из шаблона PAGETEMPLATE объекта <OBJID>
+ - days
+ - days2sec
+ - dev () - возвращает 1 при включенном  режиме разработки
+ - distinct
+ - distlist
+ - env
+ - equal(<a>,<b>)  - <a> eq <b>
+ - fs (<prm>,<pattern>,<up>) - возвращает список id объектов ниже <up> со значением параметра <prm>=<pattern>
+ - html (<OBJID>) - возвращает html файл собранный из шаблона PAGETEMPLATE объекта <OBJID>
+ - id(<KEY>) - номер объекта с заданным ключом
+ - inlist (<LISTVALUE>,<ELM>) проверяет присутствует ли <ELM> в списке <LISTVALUE> 
+ - iscurrent(<PRMNAME>,<CGIPRMNAME>) - сравнивает значение параметра <PRMNAME> cо значением CGI-параметра <CGIPRMNAME> (умолчание iscurrent(_ID,1))
+ - l(<quotted list>) - возвращает список <quotted list в списочном контектсе>
+ - lowelms
+ - lowlevel
+ - lowlist(<UPPER ID>) - список нижних объектов находящихся ниже объекта <UPPER ID>
+ - lrnd(<UPPER ID>) - случайный нижний объект находящийся ниже объекта <UPPER ID>
+ - max(<ITEMIDS>,<EXPR>)  - находит максимальное значение <EXPR> среди всех объектов <ITEMIDS> 
+ - maxobj
+ - min(<ITEMIDS>,<EXPR>)  - находит минимальное значение <EXPR> среди всех объектов <ITEMIDS> 
+ - minobj
+ - month() - возвращает время первого числа текущего месяца
+ - now() - возвращает текущее время
+ - p(<PRMNAME>,<OBJID>) - значение параметра, возможно использование мультипараметров (<PRMNAME>=<p1>;<p2>;...) и мультиобъектов (<OBJID>=<ID1>;<ID2>...)
+ - page(<TEMPLATENAME>,<FIRSTPARAMVALUE>) - возвращает 1 если отображается страница /_<TEMPLATENAME> или /_<TEMPLATENAME>/<FIRSTPARAMVALUE>
+ - plist
+ - position
+ - prm (<ID>) - возвращает имя параметра (pkey) <ID>, где <ID> номер объекта ассоциированного с данным параметром
+ - prmtype
+ - set (<ID>,<PRM>,<VALUE>) - установка значение параметра <PRM> объекта <ID> в <VALUE>
+ - setv (<ID>,<PRM>,<VALUE>) - установка значения виртуального параметра <PRM> объекта <ID> в <VALUE>
+ - splitprice(<NUMBER>) - возвращает число разделенное на тысячи 1000000 -> 1 000 000
+ - sum (<ITEMIDS>,<EXPR>) - суммирует значение <EXPR> у всех объектов <ITEMIDS> 
+ - today (синоним now())
+ - ubackref (<UPPERID>,<PRM>,<CONDITION>,<ID>) обратная ссылка, список верхних объектов находящихся ниже UPPERID сыылающихся на объект ID в параметре PRM с выполняющимся условием CONDITION (если <UPPERID>=0 или не задан, возвращаются все объекты ссылающиеся параметром PRM на текущий
+
+ - uobj (<LOWER ID>) - верхний объект к которому подцеплен текущий
+ - up
+ - urnd(<UPPER ID>) - случайный верхний объект находящийся на один уровень ниже <UPPER ID>
