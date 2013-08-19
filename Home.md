@@ -1,4 +1,4 @@
-Tags
+[Tags  (Теги)](https://github.com/vjp/fcms/wiki/Tags)
 Funcs
 ExtFuncs
 Replacements
