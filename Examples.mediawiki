@@ -1,6 +1,7 @@
 * Пример календарика на текущий месяц
 
-`<table>
+{code}
+<table>
 <tr>
     <th>Пн</th>
     <th>Вт</th>
@@ -17,4 +18,5 @@
 </cml:loop>
 </tr>
 </cml:for>
-</table>`
+</table>
+{code}
