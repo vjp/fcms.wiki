@@ -34,7 +34,7 @@
  - minobj
  - month() - возвращает время первого числа текущего месяца
  - now() - возвращает текущее время
- - p(<PRMNAME>,<OBJID>) - значение параметра, возможно использование мультипараметров (<PRMNAME>=<p1>;<p2>;...) и мультиобъектов (<OBJID>=<ID1>;<ID2>...)
+ - ```p(<PRMNAME>,<OBJID>)``` - значение параметра, возможно использование мультипараметров (PRMNAME=p1;p2;...) и мультиобъектов (OBJID=ID1;ID2...)
  - page(<TEMPLATENAME>,<FIRSTPARAMVALUE>) - возвращает 1 если отображается страница /_<TEMPLATENAME> или /_<TEMPLATENAME>/<FIRSTPARAMVALUE>
  - plist
  - position
