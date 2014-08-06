@@ -9,7 +9,9 @@
 
  - clear
  - clearcache() - очищает сохраненный кеш
- - count
+ - count (<list expression>) - возвращает количество элементов в списке
+Примеры:
+``` count(lowlist()) ```
  - csv (<OBJID>) - возвращает cvs файл собранный из шаблона PAGETEMPLATE объекта <OBJID>
  - days
  - days2sec
