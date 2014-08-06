@@ -11,7 +11,7 @@
  - clearcache() - очищает сохраненный кеш
 
  - count (<list expression>) - возвращает количество элементов в списке
-Примеры:
+Пример:
 ``` count(lowlist()) ```
 
  - csv (<OBJID>) - возвращает cvs файл собранный из шаблона PAGETEMPLATE объекта <OBJID>
@@ -30,7 +30,10 @@
  - l(<quotted list>) - возвращает список <quotted list в списочном контектсе>
  - lowelms
  - lowlevel
- - lowlist(<UPPER ID>) - список нижних объектов находящихся ниже объекта <UPPER ID>
+
+ - ```lowlist(<UPPER ID>,<FILTERING EXPRESSION>)``` - список нижних объектов находящихся ниже объекта <UPPER ID> если задан <FILTERING EXPRESSION> то в список попадут только те объекты возвращающие 1 при вычислении этого выражения Пример:
+``` lowlist(id(UPPERELEMENT),'p(FILTERINGFLAG)') ```
+ 
  - lrnd(<UPPER ID>) - случайный нижний объект находящийся ниже объекта <UPPER ID>
  - max(<ITEMIDS>,<EXPR>)  - находит максимальное значение <EXPR> среди всех объектов <ITEMIDS> 
  - maxobj
