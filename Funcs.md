@@ -31,7 +31,7 @@
  - lowelms
  - lowlevel
 
- - ```lowlist(<UPPER ID>,<FILTERING EXPRESSION>)``` - список нижних объектов находящихся ниже объекта <UPPER ID> если задан <FILTERING EXPRESSION> то в список попадут только те объекты возвращающие 1 при вычислении этого выражения Пример:
+ - ```lowlist(<UPPER ID>,<FILTERING EXPRESSION>)``` - список нижних объектов находящихся ниже объекта <UPPER ID>. Если задано ```<FILTERING EXPRESSION>``` то в список попадут только те объекты возвращающие 1 при вычислении этого выражения Пример:
 ``` lowlist(id(UPPERELEMENT),'p(FILTERINGFLAG)') ```
  
  - lrnd(<UPPER ID>) - случайный нижний объект находящийся ниже объекта <UPPER ID>
