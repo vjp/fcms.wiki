@@ -21,6 +21,30 @@
  - distinct
  - distlist
  - env
+
+ - ```email (<%opts>)``` - отправляет письмо, опции
+     - to - адреса, куда отсылать, через запятую
+     - from - адрес отправителя
+     - message	- текст письма
+     - subject	- тема письма	
+     - html  - флаг тела письма в HTML
+     - charset - кодировка письма
+     - letterid - id объекта письма, параметры этого объекта LETTERTO LETTERFROM LETTERTEXT LETTERSUBJECT LETTERHTML заменяют параметры функции
+     - objid - объект относительно которого может процесситься шаблон 
+     - csv - флаг csv-файла в теле письма
+     - log - флаг включения логирования текста письма в системе
+
+  Пример
+    ```email({	from=>'webadmin@moccklad.ru',
+	to=>$cemail,
+	subject=>"Онлайн-заказ $zid",
+	message=>p(PAGETEMPLATE,id(CLIENTORDERLETTER)),
+        html=>1,
+	log=>1
+    });```
+
+	
+
  - ```equal(<a>,<b>)```  - ```<a> eq <b>```
  - fs (<prm>,<pattern>,<up>) - возвращает список id объектов ниже <up> со значением параметра <prm>=<pattern>
  - html (<OBJID>) - возвращает html файл собранный из шаблона PAGETEMPLATE объекта <OBJID>
