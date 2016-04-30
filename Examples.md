@@ -58,3 +58,9 @@ filterexpr="p(NEW)==1" вернет список объектов у котор�
 gr(<имя параметра>,<что меняем>,<на что меняем>,<сколько штук обрабатываем за один раз>)
 gr('PAGETEMPLATE','http://www.site.com','https://www.site.com',15)
 ```
+
+* Выполнение запроса к базе
+
+```
+vCMS::Proxy::DBQuery("ALTER TABLE vlshist ADD `user` varchar(50) default NULL")
+```
