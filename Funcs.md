@@ -50,10 +50,12 @@
  - html (<OBJID>) - возвращает html файл собранный из шаблона PAGETEMPLATE объекта <OBJID>
  - id(<KEY>) - номер объекта с заданным ключом    ```id(<KEYNAME>)=<id>```
  
-- ```inlist (<LISTVALUE>,<ELM>)``` проверяет присутствует ли ```<ELM>``` в списке ```<LISTVALUE>``` 
+ - ```inlist (<LISTVALUE>,<ELM>)``` проверяет присутствует ли ```<ELM>``` в списке ```<LISTVALUE>``` 
 
-- iscurrent(<PRMNAME>,<CGIPRMNAME>) - сравнивает значение параметра <PRMNAME> cо значением CGI-параметра <CGIPRMNAME> (умолчание iscurrent(_ID,1))
- - l(<quotted list>) - возвращает список <quotted list в списочном контектсе>
+ - ```iscurrent(<PRMNAME>,<CGIPRMNAME>)``` - сравнивает значение параметра PRMNAME cо значением CGI-параметра CGIPRMNAME (умолчание iscurrent(_ID,1))
+
+ - ```l(<quotted list>)``` - возвращает список quotted list в списочном контексте>
+
  - lowelms
  - lowlevel
 
