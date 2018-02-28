@@ -29,9 +29,7 @@
      - subject	- тема письма	
      - html  - флаг тела письма в HTML
      - charset - кодировка письма
-     - letterid - id объекта письма, параметры этого объекта LETTERTO LETTERFROM LETTERTEXT LETTERSUBJECT
-
- LETTERHTML заменяют параметры функции
+     - letterid - id объекта письма, параметры этого объекта LETTERTO LETTERFROM LETTERTEXT LETTERSUBJECT LETTERHTML заменяют параметры функции
      - objid - объект относительно которого может процесситься шаблон 
      - csv - флаг csv-файла в теле письма
      - log - флаг включения логирования текста письма в системе
