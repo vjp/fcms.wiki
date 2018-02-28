@@ -31,10 +31,6 @@
      - charset - кодировка письма
      - letterid - id объекта письма, параметры этого объекта LETTERTO LETTERFROM LETTERTEXT LETTERSUBJECT
 
-    Пример 
-
-  ```email({from=>'admin@site.ru',to=>'client@site.ru',subject=>'test',message=>'test'});```
-
  LETTERHTML заменяют параметры функции
      - objid - объект относительно которого может процесситься шаблон 
      - csv - флаг csv-файла в теле письма
