@@ -8,6 +8,9 @@
 ``` http://site.com/_TEMPLATE/678/679?q=test  cgi(1)=678 cgi(2)=679 cgi(q)=test cgi(view)=TEMPLATE```
 
  - clear
+
+ - ```clear_history (<LIMIT>)``` - очищает историю изменения параметров, LIMIT - количество очищаемых значений, по умолчанию 1000000 
+
  - clearcache() - очищает сохраненный кеш
 
  - count (<list expression>) - возвращает количество элементов в списке
