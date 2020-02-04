@@ -41,6 +41,24 @@ p(<имя параметра>,<id объекта>)
 </cml:list>
 ```
 
+* Пагинация с кастомными номерами страниц
+
+```
+<cml:list expr='lowlist(id(SITEBLOCKS))' pagination='1'>
+  PAGE NAME: <cml:text  prm='_NAME'/> <br/>
+</cml:list>  
+
+<hr/>
+PAGE NUMBERS: 
+    <cml:list container='5' expr='lowlist(id(SITEBLOCKS))'>
+			<cml:if expr="_CONTAINERINDEX eq cgi('page')"> ACTIVE PAGE:[<cml:text expr='_CONTAINERINDEX'/>]  </cml:if>
+			<cml:else>
+				<cml:a pagenum='_CONTAINERINDEX'> PAGE: <cml:text expr='_CONTAINERINDEX'/>)</cml:a>
+			</cml:else>
+			<cml:container/>
+		</cml:list>
+```    
+
 * Как фильтровать список
 
 ```
