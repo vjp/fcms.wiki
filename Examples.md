@@ -49,6 +49,7 @@ p(<имя параметра>,<id объекта>)
 </cml:list>  
 
 <hr/>
+<!--<cml:pagination limit='5' expr='lowlist(id(SITEBLOCKS))'/> -->
 PAGE NUMBERS: 
     <cml:list container='5' expr='lowlist(id(SITEBLOCKS))'>
 			<cml:if expr="_CONTAINERINDEX eq cgi('page')"> ACTIVE PAGE:[<cml:text expr='_CONTAINERINDEX'/>]  </cml:if>
