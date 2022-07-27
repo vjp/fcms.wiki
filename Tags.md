@@ -43,7 +43,20 @@
     - src - переопределяет путь к картинке
  - `include` - вставка блока
     - `set404` - форсированная отдача 404 ошибки 
- 
+    - `id` -
+    - `idexpr` - 
+    - `notfound` -
+    - `idcgi` -
+    - `name` -
+    - `key` - 
+    - `namecgi` -
+    - `param` или `prm` -
+    - `readonly` -
+    - `validupkey` -
+    - `validexpr` -
+    - `validupexpr` - 
+    - `validkey` -
+    - `validempty` -
  - `inputdate` - элемент ввода даты 
  - `inputfile` - элемент ввода файла
  - `inputparam` - элемент ввода параметра 
