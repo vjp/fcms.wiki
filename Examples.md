@@ -83,3 +83,8 @@ gr('PAGETEMPLATE','http://www.site.com','https://www.site.com',15)
 ```
 vCMS::Proxy::DBQuery("ALTER TABLE vlshist ADD `user` varchar(50) default NULL")
 ```
+
+* Что прописать в шаблон чтоб отдавался 404-ый статус
+```
+<cml:include set404='1'/>
+```
